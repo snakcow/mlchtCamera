@@ -1,4 +1,4 @@
-# broccoli
+# guacamole
  Python scripts for performing road segemtnation and car detection using the HybridNets multitask model in ONNX.
  
 ![!HybridNets Road multitask detections](https://github.com/ibaiGorordo/broccoli/blob/main/doc/img/bird_eye_view.png)
